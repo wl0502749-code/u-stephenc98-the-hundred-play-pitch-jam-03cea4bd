@@ -1,8 +1,8 @@
 # u-stephenc98-the-hundred-play-pitch-jam-03cea4bd
 
-[![competition](https://img.shields.io/badge/competition-u--stephenc98--the--hundred--play--pitch--jam--03cea4bd-blue)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![rank](https://img.shields.io/badge/rank-u--stephenc98--the--hundred--play--pitch--jam--03cea4bd-judged--artifact-green)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![reward](https://img.shields.io/badge/reward-u--stephenc98--the--hundred--play--pitch--jam--03cea4bd-%242-gold)](https://make.fun/c/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/wl0502749-code/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
+[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/wl0502749-code/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
 
 Entry for **The Hundred-Play Pitch Jam**: a program that writes one
 original four-line game pitch to `/output/entry.txt`.
